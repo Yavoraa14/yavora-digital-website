@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="YAVORA DIGITAL creates modern websites, creative videos, posters, pamphlets and professional CVs.">
+  <meta name="theme-color" content="#f8e9e9">
+  <title>YAVORA DIGITAL | Your Vision, Our Creation</title>
+  <style>
+    :root{--pink:#f3d8dc;--pink2:#f9eeee;--rose:#d99aa5;--ink:#191719;--muted:#6c6266;--paper:#fffafa;--line:#ead9dc;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,250,250,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:var(--serif);font-size:27px;letter-spacing:3px}.brand small{display:block;font:10px var(--sans);letter-spacing:5px;text-align:center;margin-top:-4px}
+    nav{display:flex;gap:24px;font-size:13px}nav a:hover{color:#a65c6a}.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px}
+    .hero{padding:86px 0 74px;background:radial-gradient(circle at 80% 15%,#f2d9de 0,transparent 30%),linear-gradient(120deg,#fffafa,#f7e8e9)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:11px;color:#98616b;font-weight:bold}
+    h1{font:clamp(48px,7vw,82px)/.98 var(--serif);letter-spacing:-2px;margin:18px 0}.hero p{max-width:520px;color:var(--muted);font-size:17px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:1px solid var(--ink);padding:13px 21px;border-radius:30px;font-size:13px;font-weight:bold;transition:.2s}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #29151b20}
+    .visual{min-height:390px;border:1px solid #e5cbd0;border-radius:28px;padding:25px;background:linear-gradient(145deg,#f5dfe2,#fff9f8);box-shadow:0 25px 65px #5c303018;position:relative;overflow:hidden}
+    .visual:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#fff9;right:-70px;top:-80px}.visual-label{position:relative;z-index:1;font:italic 25px var(--serif);max-width:220px}
+    .mock-window{position:relative;z-index:1;margin:35px auto 0;background:#211e22;color:white;border-radius:15px;padding:18px;width:90%;box-shadow:0 18px 30px #0003;transform:rotate(-3deg)}
+    .mock-top{display:flex;justify-content:space-between;font-size:9px;letter-spacing:2px;color:#e8c9d0}.mock-title{font:34px/1.05 var(--serif);margin:34px 0 8px}.mock-sub{font-size:10px;color:#d9cbd0}.mock-pill{display:inline-block;background:#e6aeb9;color:#23191c;border-radius:20px;padding:7px 12px;font-size:9px;margin-top:20px}
+    section{padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{margin-bottom:8px}h2{font:clamp(34px,4vw,48px)/1.1 var(--serif);margin:0}.intro{max-width:620px;margin:14px auto 0;color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #391a2210}.ico{width:45px;height:45px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:21px;margin-bottom:18px}.card h3{font:23px var(--serif);margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0 0 13px}.card ul{padding-left:18px;color:#554c50;font-size:13px;margin-bottom:0}
+    .about{background:#f8eded}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-box{background:#fffafa;border:1px solid var(--line);padding:36px;border-radius:24px}.about-box .big{font:italic 38px/1.15 var(--serif);color:#9e6570}.about p{color:var(--muted)}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{min-height:205px;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:linear-gradient(145deg,#f1d8dd,#fff)}.project:nth-child(2){background:linear-gradient(145deg,#242126,#5c4b53);color:white}.project:nth-child(3){background:linear-gradient(145deg,#e9e1d7,#fff)}.project:nth-child(4){background:linear-gradient(145deg,#f4e2e3,#fff)}.project:nth-child(5){background:linear-gradient(145deg,#e5d9dc,#fff)}.project:nth-child(6){background:linear-gradient(145deg,#f1d9c9,#fff)}
+    .project .type{font-size:10px;letter-spacing:3px;text-transform:uppercase}.project strong{font:27px/1.1 var(--serif);max-width:220px}.project small{opacity:.75}
+    .why{background:#211e22;color:white}.why .intro{color:#d8cbd0}.benefits{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.benefit{text-align:center;padding:18px 10px;border:1px solid #ffffff26;border-radius:15px}.benefit b{display:block;font-size:13px;margin-top:10px}.benefit span{font-size:24px}
+    .contact{background:linear-gradient(120deg,#f7e7e9,#fffafa)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.contact-card{background:white;border:1px solid var(--line);padding:28px;border-radius:22px}.contact-card p{color:var(--muted)}label{display:block;font-size:12px;font-weight:bold;margin:13px 0 5px}input,textarea,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:14px var(--sans);background:#fffdfd}textarea{min-height:105px;resize:vertical}.contact-card button{margin-top:15px;cursor:pointer}
+    footer{background:#191719;color:#eee;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot p{font-size:12px;color:#c6b9be;margin:5px 0}.foot .brand{font-size:22px}
+    @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fffafa;padding:18px 5%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.visual{min-height:330px}.services{grid-template-columns:repeat(2,1fr)}.portfolio{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.services,.portfolio{grid-template-columns:1fr}.project{min-height:165px}.foot{align-items:flex-start;flex-direction:column}.brand{font-size:23px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">YAVORA<small>DIGITAL</small></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Ideas • Websites • Impact</div>
+        <h1>Creative digital solutions for your brand.</h1>
+        <p>YAVORA DIGITAL helps you build a strong online presence with modern websites, creative designs and engaging content.</p>
+        <div class="actions"><a class="btn primary" href="#services">Explore services</a><a class="btn" href="#contact">Start a project ↗</a></div>
+      </div>
+      <div class="visual" aria-label="Decorative website preview">
+        <div class="visual-label">Your vision.<br>Our creation. ♡</div>
+        <div class="mock-window"><div class="mock-top"><span>YAVORA DIGITAL</span><span>HOME&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span></div><div class="mock-title">Build your<br>dream website.</div><div class="mock-sub">MODERN • FAST • RESPONSIVE</div><span class="mock-pill">LET'S CREATE ↗</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div><div class="eyebrow">A little about us</div><h2>Good ideas deserve a beautiful digital presence.</h2><p>YAVORA DIGITAL is a creative digital studio for individuals, startups and growing businesses. We bring ideas to life through thoughtful design, useful digital experiences and content made to connect with people.</p><p>Our approach is simple: understand your vision, create with care and deliver work that helps your brand move forward.</p></div>
+      <div class="about-box"><div class="big">From ideas<br>to impact. ♡</div><p>Creative thinking, clear communication and attention to detail are at the heart of every project.</p><a class="btn" href="#contact">Let's work together</a></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Our services</h2><p class="intro">Creative support for your brand, business and professional presence.</p></div>
+      <div class="services">
+        <article class="card"><div class="ico">◎</div><h3>Website Development</h3><p>Modern, responsive and user-friendly websites that help your business grow.</p><ul><li>Business websites</li><li>Portfolio websites</li><li>E-commerce & landing pages</li></ul></article>
+        <article class="card"><div class="ico">▶</div><h3>Video Editing</h3><p>Engaging video content designed for digital platforms.</p><ul><li>Reels and short clips</li><li>YouTube videos</li><li>Promotional videos</li></ul></article>
+        <article class="card"><div class="ico">▧</div><h3>Poster Making</h3><p>Creative visuals to help your message stand out.</p><ul><li>Social media posts</li><li>Banners and brand posters</li><li>Custom designs</li></ul></article>
+        <article class="card"><div class="ico">▤</div><h3>Pamphlet Design</h3><p>Clear, attractive promotional materials for your business.</p><ul><li>Business pamphlets</li><li>Flyers and brochures</li><li>Leaflets</li></ul></article>
+        <article class="card"><div class="ico">✎</div><h3>CV / Resume Creation</h3><p>Well-organised professional CVs with clean, modern formatting.</p><ul><li>Resume creation</li><li>ATS-conscious formatting</li><li>Editable document layouts</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Portfolio preview</h2><p class="intro">Replace these sample tiles with your real client work and project images when ready.</p></div>
+      <div class="portfolio">
+        <div class="project"><span class="type">Web design</span><strong>Business website concept</strong><small>Website development</small></div>
+        <div class="project"><span class="type">Video editing</span><strong>Stories in motion.</strong><small>Reels • Short videos</small></div>
+        <div class="project"><span class="type">Poster design</span><strong>Make your message seen.</strong><small>Social media creative</small></div>
+        <div class="project"><span class="type">Print design</span><strong>Designed to inform.</strong><small>Pamphlet • Flyer</small></div>
+        <div class="project"><span class="type">Resume design</span><strong>Your next chapter starts here.</strong><small>CV / Resume</small></div>
+        <div class="project"><span class="type">Brand creative</span><strong>Ideas with identity.</strong><small>Custom design</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap"><div class="section-head"><div class="eyebrow">The YAVORA promise</div><h2>Why work with us?</h2><p class="intro">A thoughtful, client-friendly approach from first idea to final delivery.</p></div>
+      <div class="benefits"><div class="benefit"><span>✧</span><b>Creative designs</b></div><div class="benefit"><span>◷</span><b>Timely delivery</b></div><div class="benefit"><span>◇</span><b>Quality focused</b></div><div class="benefit"><span>₹</span><b>Affordable options</b></div><div class="benefit"><span>♡</span><b>Client support</b></div></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="eyebrow">Let's create something</div><h2>Have a project in mind?</h2><p>Tell us what you need. We'll connect with you on WhatsApp to discuss the details, timeline and pricing.</p><p><strong>WhatsApp:</strong> +91 79823 89912</p><a class="btn primary" href="https://wa.me/917982389912" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+      <form class="contact-card" id="leadForm">
+        <h3 style="font:25px Georgia;margin:0">Send an enquiry</h3>
+        <label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com">
+        <label for="service">Service required</label><select id="service" name="service"><option>Website Development</option><option>Video Editing</option><option>Poster Making</option><option>Pamphlet Design</option><option>CV / Resume Creation</option><option>Other</option></select>
+        <label for="details">Project details</label><textarea id="details" name="details" placeholder="Tell us a little about your project"></textarea>
+        <button class="btn primary" type="submit">Send enquiry on WhatsApp ↗</button>
+        <p style="font-size:11px;margin-bottom:0">This form opens WhatsApp with your message; it does not store submissions on a server.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand">YAVORA DIGITAL</div><p>WE DESIGN • YOU GROW ♡</p></div><p>© <span id="year"></span> YAVORA DIGITAL. All rights reserved.</p></div></footer>
+<script>
+  // EDIT YOUR BUSINESS WHATSAPP NUMBER HERE (country code + number, digits only).
+  const WHATSAPP_NUMBER = "917982389912";
+  const menuBtn=document.getElementById("menuBtn"), nav=document.getElementById("nav");
+  menuBtn.addEventListener("click",()=>nav.classList.toggle("open"));
+  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+  document.getElementById("year").textContent=new Date().getFullYear();
+  document.getElementById("leadForm").addEventListener("submit",e=>{
+    e.preventDefault();
+    const name=document.getElementById("name").value.trim();
+    const email=document.getElementById("email").value.trim();
+    const service=document.getElementById("service").value;
+    const details=document.getElementById("details").value.trim();
+    const message=`Hello YAVORA DIGITAL!%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email || "Not provided")}%0AService: ${encodeURIComponent(service)}%0AProject details: ${encodeURIComponent(details || "Not provided")}`;
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,"_blank","noopener");
+  });
+</script>
+</body>
+</html>
