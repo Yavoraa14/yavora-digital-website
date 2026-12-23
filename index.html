@@ -23,6 +23,20 @@
     .mock-top{display:flex;justify-content:space-between;font-size:9px;letter-spacing:2px;color:#e8c9d0}.mock-title{font:34px/1.05 var(--serif);margin:34px 0 8px}.mock-sub{font-size:10px;color:#d9cbd0}.mock-pill{display:inline-block;background:#e6aeb9;color:#23191c;border-radius:20px;padding:7px 12px;font-size:9px;margin-top:20px}
     section{padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{margin-bottom:8px}h2{font:clamp(34px,4vw,48px)/1.1 var(--serif);margin:0}.intro{max-width:620px;margin:14px auto 0;color:var(--muted)}
     .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #391a2210}.ico{width:45px;height:45px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:21px;margin-bottom:18px}.card h3{font:23px var(--serif);margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0 0 13px}.card ul{padding-left:18px;color:#554c50;font-size:13px;margin-bottom:0}
+
+    .pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .price-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+    .price-card h3{font:25px var(--serif);margin:0 0 5px}
+    .price-card .sub{font-size:13px;color:var(--muted);margin:0 0 16px}
+    .price-row{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid #f1e5e7;font-size:13px}
+    .price-row:last-child{border-bottom:0}.price-row strong{white-space:nowrap;color:#a65c6a}
+    .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .package{background:#211e22;color:white;border-radius:20px;padding:24px}
+    .package:nth-child(2){background:#eac5cc;color:#211e22}
+    .package:nth-child(3){background:#f8eded;color:#211e22}
+    .package h3{font:24px var(--serif);margin:0}.package .amount{font:32px var(--serif);margin:12px 0}
+    .package p{font-size:13px;opacity:.85}.price-note{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+    @media(max-width:800px){.pricing-grid,.packages{grid-template-columns:1fr}}
     .about{background:#f8eded}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-box{background:#fffafa;border:1px solid var(--line);padding:36px;border-radius:24px}.about-box .big{font:italic 38px/1.15 var(--serif);color:#9e6570}.about p{color:var(--muted)}
     .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{min-height:205px;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);background:linear-gradient(145deg,#f1d8dd,#fff)}.project:nth-child(2){background:linear-gradient(145deg,#242126,#5c4b53);color:white}.project:nth-child(3){background:linear-gradient(145deg,#e9e1d7,#fff)}.project:nth-child(4){background:linear-gradient(145deg,#f4e2e3,#fff)}.project:nth-child(5){background:linear-gradient(145deg,#e5d9dc,#fff)}.project:nth-child(6){background:linear-gradient(145deg,#f1d9c9,#fff)}
     .project .type{font-size:10px;letter-spacing:3px;text-transform:uppercase}.project strong{font:27px/1.1 var(--serif);max-width:220px}.project small{opacity:.75}
@@ -38,7 +52,7 @@
   <div class="wrap nav">
     <a class="brand" href="#home">YAVORA<small>DIGITAL</small></a>
     <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
-    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 <main>
@@ -74,6 +88,71 @@
         <article class="card"><div class="ico">▤</div><h3>Pamphlet Design</h3><p>Clear, attractive promotional materials for your business.</p><ul><li>Business pamphlets</li><li>Flyers and brochures</li><li>Leaflets</li></ul></article>
         <article class="card"><div class="ico">✎</div><h3>CV / Resume Creation</h3><p>Well-organised professional CVs with clean, modern formatting.</p><ul><li>Resume creation</li><li>ATS-conscious formatting</li><li>Editable document layouts</li></ul></article>
       </div>
+    </div>
+  </section>
+
+
+  <section id="pricing" class="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Clear & affordable</div><h2>Our Pricing Menu</h2><p class="intro">Thoughtful digital solutions for every stage of your journey. Choose a service and let’s create something beautiful.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card"><h3>Website Development</h3><p class="sub">Websites designed around your goals.</p>
+          <div class="price-row"><span>One-page website</span><strong>₹2,999</strong></div>
+          <div class="price-row"><span>Basic website (3–5 pages)</span><strong>₹5,999</strong></div>
+          <div class="price-row"><span>Professional website (6–8 pages)</span><strong>₹9,999</strong></div>
+          <div class="price-row"><span>Portfolio website</span><strong>₹4,999</strong></div>
+          <div class="price-row"><span>E-commerce website</span><strong>₹14,999 onwards</strong></div>
+          <div class="price-row"><span>Website redesign</span><strong>₹3,999 onwards</strong></div>
+          <div class="price-row"><span>Landing page</span><strong>₹2,499</strong></div>
+          <div class="price-row"><span>Maintenance (monthly)</span><strong>₹999</strong></div>
+        </article>
+        <article class="price-card"><h3>Video Editing</h3><p class="sub">Make your content more engaging.</p>
+          <div class="price-row"><span>Basic reel (up to 30 sec)</span><strong>₹399</strong></div>
+          <div class="price-row"><span>Professional reel</span><strong>₹699</strong></div>
+          <div class="price-row"><span>Promotional video</span><strong>₹999</strong></div>
+          <div class="price-row"><span>Product advertisement</span><strong>₹1,499</strong></div>
+          <div class="price-row"><span>YouTube video (up to 5 min)</span><strong>₹999</strong></div>
+          <div class="price-row"><span>YouTube video (5–10 min)</span><strong>₹1,799</strong></div>
+          <div class="price-row"><span>8 reels monthly</span><strong>₹2,999</strong></div>
+          <div class="price-row"><span>12 reels monthly</span><strong>₹4,499</strong></div>
+        </article>
+        <article class="price-card"><h3>Poster & Graphic Design</h3><p class="sub">Creative visuals for your brand.</p>
+          <div class="price-row"><span>Basic poster</span><strong>₹199</strong></div>
+          <div class="price-row"><span>Promotional poster</span><strong>₹349</strong></div>
+          <div class="price-row"><span>Festival poster</span><strong>₹299</strong></div>
+          <div class="price-row"><span>Advertisement poster</span><strong>₹399</strong></div>
+          <div class="price-row"><span>Instagram post</span><strong>₹199</strong></div>
+          <div class="price-row"><span>Instagram story</span><strong>₹149</strong></div>
+          <div class="price-row"><span>5 social media posts</span><strong>₹899</strong></div>
+          <div class="price-row"><span>10 social media posts</span><strong>₹1,599</strong></div>
+        </article>
+        <article class="price-card"><h3>Pamphlet & Brochure Design</h3><p class="sub">Print-ready promotional materials.</p>
+          <div class="price-row"><span>Single-side pamphlet</span><strong>₹399</strong></div>
+          <div class="price-row"><span>Double-side pamphlet</span><strong>₹599</strong></div>
+          <div class="price-row"><span>A4 flyer</span><strong>₹499</strong></div>
+          <div class="price-row"><span>Bi-fold brochure</span><strong>₹799</strong></div>
+          <div class="price-row"><span>Tri-fold brochure</span><strong>₹999</strong></div>
+          <div class="price-row"><span>Business profile brochure</span><strong>₹1,499</strong></div>
+          <div class="price-row"><span>Restaurant menu</span><strong>₹799</strong></div>
+        </article>
+        <article class="price-card"><h3>CV & Resume Making</h3><p class="sub">Present your skills with confidence.</p>
+          <div class="price-row"><span>Basic resume</span><strong>₹299</strong></div>
+          <div class="price-row"><span>Professional resume</span><strong>₹499</strong></div>
+          <div class="price-row"><span>ATS-friendly resume</span><strong>₹699</strong></div>
+          <div class="price-row"><span>Experienced professional CV</span><strong>₹999</strong></div>
+          <div class="price-row"><span>Cover letter</span><strong>₹299</strong></div>
+          <div class="price-row"><span>Resume + cover letter</span><strong>₹899</strong></div>
+          <div class="price-row"><span>LinkedIn profile optimisation</span><strong>₹599</strong></div>
+        </article>
+      </div>
+      <div class="section-head" style="margin:42px 0 22px"><div class="eyebrow">Best value</div><h2>Monthly Packages</h2></div>
+      <div class="packages">
+        <article class="package"><h3>Starter</h3><div class="amount">₹1,999 <small>/ month</small></div><p>5 posters + 2 short video edits + 2 stories</p></article>
+        <article class="package"><h3>Business Growth</h3><div class="amount">₹3,999 <small>/ month</small></div><p>8 posters + 4 video edits + 4 stories + 1 pamphlet</p></article>
+        <article class="package"><h3>Premium</h3><div class="amount">₹6,999 <small>/ month</small></div><p>12 posters + 8 video edits + 8 stories + 1 brochure</p></article>
+      </div>
+      <p class="price-note">Prices are starting rates. Final quotation depends on project requirements. 50% advance is required to begin. Two revisions are included. Domain, hosting, paid plugins and printing are charged separately.</p>
+      <div class="actions" style="justify-content:center"><a class="btn primary" href="#contact">Get a quote ↗</a></div>
     </div>
   </section>
 
